@@ -1,0 +1,16 @@
+{
+  "Pedidos": [
+    {
+      "cliente": "Maria",
+      "produto": "Limao-TR",
+      "quantidade": "1",
+      "id": 1
+    },
+    {
+      "cliente": "Joao",
+      "produto": "Limao-TR",
+      "quantidade": "1",
+      "id": 2
+    }
+  ]
+}

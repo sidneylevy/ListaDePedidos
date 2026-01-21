@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedidos</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>  
+    <header>
+      <input type="text" id="busca" onkeyup="pesquisarPedido()" placeholder="pesquisar por cliente" />
+    </header>
+    <main>
+      <section id="tarefas">
+        <h2>Pedidos <button onclick="abrirModal()">novo pedido</button></h2>
+        <ul id="lista"></ul>
+        <h6 id="semRegistro">Nenhum pedido registrado</h6>
+      </section>
+      <section id="overlay" onclick="fecharModal()"></section>
+      <div class="modal" id="criarTarefa">
+        <form onsubmit="novaTarefa()">
+          <h3>
+            Criar Pedido
+            <i class='bx  bx-x' onclick="fecharModal()"></i> 
+            
+          </h3>
+          <label for="titulo">Cliente</label>
+          <input type="text" id="cliente" required />
+          <label for="descricao">Selecionar pedido</label>
+
+          <div id="descricaoPedido">
+            <select id="produto" required>
+              <option value="">Carregando produtos...</option>
+            </select>
+            <input type="number" id="quantidade" value="1" min="1" />
+          </div>
+
+          <div>
+            <button type="submit" id="criarList">Criar</button>
+            <button type="button" id="retirar_btn" onclick="salvarAtualizacao()">Atualizar</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
